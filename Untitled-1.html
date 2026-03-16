@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- CUSTOMIZE HERE: Website Title -->
+<title>Eureka Engine</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+background:#0b0f19;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+position:fixed;
+width:100%;
+background:rgba(10,10,20,0.6);
+backdrop-filter:blur(10px);
+z-index:100;
+}
+
+/* CUSTOMIZE HERE: Company Logo Text */
+.logo{
+font-size:22px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+opacity:0.8;
+transition:0.3s;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+padding:0 20px;
+}
+
+.hero h1{
+font-size:60px;
+max-width:900px;
+line-height:1.1;
+}
+
+/* CUSTOMIZE HERE: Hero Description */
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+opacity:0.7;
+max-width:600px;
+}
+
+.cta{
+margin-top:40px;
+padding:16px 36px;
+border-radius:10px;
+background:#5c6cff;
+border:none;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cta:hover{
+transform:translateY(-4px);
+}
+
+/* SERVICES */
+
+.services{
+padding:120px 10%;
+text-align:center;
+}
+
+.services h2{
+font-size:40px;
+margin-bottom:60px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.service-card{
+background:#12172a;
+padding:40px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+padding:120px 10%;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.project{
+height:250px;
+background:#1c2035;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:0.4s;
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+padding:60px 10%;
+text-align:center;
+opacity:0.6;
+}
+
+/* CONTACT */
+#contact{
+  padding:120px 10%;
+}
+
+.contact-info{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  justify-content:center;
+  margin-top:25px;
+}
+
+.contact-card{
+  background:rgba(255,255,255,0.08);
+  padding:22px;
+  border-radius:15px;
+  min-width:220px;
+  text-align:center;
+}
+
+.contact-card h3{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.contact-card a{
+  color:#5c6cff;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.contact-card a:hover{
+  text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="logo">EUREKA ENGINE</div>
+
+<ul>
+
+<!-- CUSTOMIZE HERE: Navigation Links -->
+
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<!-- CUSTOMIZE HERE: Main Headline -->
+
+<h1>Build Powerful Digital Experiences</h1>
+
+<!-- CUSTOMIZE HERE: Description -->
+
+<p>
+We design and develop high-performance websites and web applications for modern businesses.
+</p>
+
+<!-- CUSTOMIZE HERE: Button Text -->
+
+<button class="cta" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">Start a Project</button>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<!-- CUSTOMIZE HERE: Service 1 -->
+
+<div class="service-card">
+<h3>Web Development</h3>
+<p>Modern, scalable websites built for performance.</p>
+</div>
+
+<!-- CUSTOMIZE HERE: Service 2 -->
+
+<div class="service-card">
+<h3>E-commerce</h3>
+<p>Online stores optimized for conversion.</p>
+</div>
+
+<!-- CUSTOMIZE HERE: Service 3 -->
+
+<div class="service-card">
+<h3>Web Applications</h3>
+<p>Custom platforms and SaaS solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio" class="portfolio">
+
+<h2>Selected Projects</h2>
+
+<div class="projects">
+
+<!-- CUSTOMIZE HERE: Project 1 -->
+
+<div class="project">
+Project One
+</div>
+
+<!-- CUSTOMIZE HERE: Project 2 -->
+
+<div class="project">
+Project Two
+</div>
+
+<!-- CUSTOMIZE HERE: Project 3 -->
+
+<div class="project">
+Project Three
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="services">
+
+<h2>Contact</h2>
+
+<!-- CUSTOMIZE HERE: Contact content -->
+
+<p>Have a project in mind? Send us a message and we’ll get back to you.</p>
+
+<div class="contact-info">
+  <div class="contact-card">
+    <h3>WhatsApp</h3>
+    <a href="https://wa.me/27653059045" target="_blank" rel="noopener">+27 65 305 9045</a>
+  </div>
+  <div class="contact-card">
+    <h3>Email</h3>
+    <a href="mailto:preciouskabuya500@gmail.com">preciouskabuya500@gmail.com</a>
+  </div>
+</div>
+
+<!-- Example form (customize as needed) -->
+
+</section>
+
+<footer>
+
+<!-- CUSTOMIZE HERE: Footer Text -->
+
+<p>©️ 2026 Eureka Engine. All rights reserved.</p>
+
+</footer>
+
+
+<!-- ANIMATION SCRIPT -->
+
+<script>
+
+/* Fade-in animation on scroll */
+
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.style.opacity = 1;
+entry.target.style.transform = "translateY(0)";
+}
+});
+});
+
+document.querySelectorAll('.service-card,.project').forEach(el=>{
+el.style.opacity=0;
+el.style.transform="translateY(40px)";
+el.style.transition="all 0.8s ease";
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
